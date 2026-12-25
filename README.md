@@ -4,7 +4,9 @@
 
 A table view with animals in two sections, written in Swift with UIKit. It shows how to build a custom cell with a picture, a name and a description.
 
-<!-- shots -->
+| Animals | End of the list |
+| :---: | :---: |
+| <img src="docs/screenshots/animals.png" width="220" alt="Animals"> | <img src="docs/screenshots/animals-end.png" width="220" alt="End of the list"> |
 
 ## How it works
 
